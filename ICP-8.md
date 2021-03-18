@@ -24,4 +24,16 @@ After entering the correct username and password, the user will land on the home
 
 ![](https://github.com/ManeeshaKondisetty/MobileProgramming/blob/main/ICP8/app/src/main/res/drawable/ss5.png)
 
- 
+I have used Intent for Activity routing.
+
+```
+                var navigate:Intent= Intent(this,HomeScreen::class.java)
+```
+
+ I have used data bundling to send the username from MainActivity to HomeScreen activity. Username is used to display a welcome message which will personalize the application.
+
+```
+                var dataBundle:Bundle= Bundle()
+                dataBundle.putString("alpha", usernamecheck)
+                navigate.putExtras(dataBundle)
+```
