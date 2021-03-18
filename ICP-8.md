@@ -22,7 +22,6 @@ When a user forgets the password, he can use the "Password hint" option. Then th
 
 After entering the correct username and password, the user will land on the home screen with a welcome message and logout button. 
 
-![](https://github.com/ManeeshaKondisetty/MobileProgramming/blob/main/ICP8/app/src/main/res/drawable/ss5.png)
 
 
  
