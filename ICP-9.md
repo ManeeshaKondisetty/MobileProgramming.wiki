@@ -70,6 +70,20 @@ if (cheeseChecked?.isChecked!!) {
         }
 ```
 
+I have used the spinner to select the country code for the phone number.
+
+```
+val arrayList = ArrayList<String>()
+        arrayList.add("+1")
+        arrayList.add("+91")
+        val arrayAdapter = ArrayAdapter(this, android.R.layout.simple_spinner_item, arrayList)
+        arrayAdapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item)
+        spinner?.adapter = arrayAdapter
+    }
+```
+![](https://github.com/ManeeshaKondisetty/MobileProgramming/blob/main/ICP9/app/src/main/res/drawable/ss7.png)
+
+
 Once the customization is over, the user can view the order summary by clicking on the summary button. Now order activity is routed to the Summary activity. Data entered or selected by the user in the Order activity are bundled and sent to the summary activity. In this Summary activity, the bundle is opened and the data is retrieved to display.
 
 ```
