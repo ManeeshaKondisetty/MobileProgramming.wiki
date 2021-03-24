@@ -13,6 +13,30 @@ On the main activity of the application, the user can enter the contact details 
 
 If the user enters invalid data or no data, an alert dialogue will be displayed.
 
+```
+val name: String = nameInput?.text.toString()
+        val phone: String = numberInput?.text.toString()
+
+        var errorMessage = "You need to fill all details to continue:\n"
+        if (name.isEmpty()) {
+            errorMessage += "• Name\n"
+        }
+
+        if (phone.isEmpty()) {
+            errorMessage += "• Phone Number\n"
+        }
+
+        val phoneValid = if (phone.isNotEmpty()) {
+            Patterns.PHONE.matcher(phone).matches()
+        } else true
+
+        if (!phoneValid) {
+            errorMessage += "• Valid Phone Number\n"
+        }
+
+        return errorMessage
+```
+
 ![](https://github.com/ManeeshaKondisetty/MobileProgramming/blob/main/ICP9/app/src/main/res/drawable/ss2.png)
 
 Quantity is set to a minimum of 1 and a maximum of 5. Otherwise, a toat message is displayed to inform the user.
