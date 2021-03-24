@@ -86,6 +86,8 @@ val arrayList = ArrayList<String>()
 
 Once the customization is over, the user can view the order summary by clicking on the summary button. Now order activity is routed to the Summary activity. Data entered or selected by the user in the Order activity are bundled and sent to the summary activity. In this Summary activity, the bundle is opened and the data is retrieved to display.
 
+![](https://github.com/ManeeshaKondisetty/MobileProgramming/blob/main/ICP9/app/src/main/res/drawable/ss4.png)
+
 ```
   val routeSummary = Intent(this, SummaryActivity::class.java)
                 val bundle = Bundle()
