@@ -42,4 +42,16 @@ If user wishes to Delete the profile, the user can click on Delete button. Data 
 
 Company Employer and Employee details applications using SQLite Database. 
 
-Used SQLite database helper to get database instances. Employee and Employer details can be entered on their respective pages to save details. If the user wishes to update the details, some mandatory key fields must be entered to update any details. Similarly
+Used SQLite database helper to get database instances. 
+
+Employee and Employer details can be entered on their respective pages to save details. If the user wishes to update the details, some mandatory key fields must be entered to update any details. 
+
+During deletion: used the helper method getReadableDatabase() to get the database and perform a deletion.
+
+Used delete method from the database to ge
+
+During update: used the helper method getWritableDatabase() to get the writable database and perform an update.
+
+Used Content Values are used to set the values for updates. Content values can directly be passed to Update method with column names and values for the arguments.
+
+Update functionality takes the key as first name in Employee Table and update functionality takes the key as company in Employer Table.
