@@ -39,3 +39,7 @@ If user wishes to Delete the profile, the user can click on Delete button. Data 
 ***
 
 # SQLite
+
+Company Employer and Employee details applications using SQLite Database. 
+
+Used SQLite database helper to get database instances. Employee and Employer details can be entered on their respective pages to save details. If the user wishes to update the details, some mandatory key fields must be entered to update any details. Similarly
