@@ -48,10 +48,13 @@ Employee and Employer details can be entered on their respective pages to save d
 
 During deletion: used the helper method getReadableDatabase() to get the database and perform a deletion.
 
-Used delete method from the database to ge
+Used delete method from the database to get the database and directly passed the values to delete method to check for the 'where argument' conditions.
 
 During update: used the helper method getWritableDatabase() to get the writable database and perform an update.
 
 Used Content Values are used to set the values for updates. Content values can directly be passed to Update method with column names and values for the arguments.
 
 Update functionality takes the key as first name in Employee Table and update functionality takes the key as company in Employer Table.
+
+Showing relevant toast messages wherever needed. Example: When user tries to delete without employee last name.
+
