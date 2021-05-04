@@ -69,7 +69,7 @@ Select Build → Generate Signed APK(Android Packaging Kit) from your Android st
 
 After completing the above step-by-step procedure, and build is successful, you will see a pop up on the bottom of your screen.
 
-//add apk2 img
+![](https://github.com/ManeeshaKondisetty/MobileProgramming/blob/main/ICP14/Notification/app/src/main/res/drawable/apk5.png)
 
 APK file and Key file will be generated and can be viewed in your designated location.
 
